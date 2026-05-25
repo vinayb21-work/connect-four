@@ -9,6 +9,7 @@
 - Player
     - id 
     - name
+    - color
 - Game
     - id
     - board
