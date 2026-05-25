@@ -14,9 +14,16 @@
     - board
     - winner (fk - player.id)
     - state: completed | in-progress
-- GamePlayer
-    - id
-    - player_id (fk) 
-    - color
 
-# connect-four
+
+## Methods:
+- Board
+    - printBoard()
+    - hasFinished()
+
+- Player
+    - getName()
+    - getColor()
+
+- Game
+    - start()
