@@ -21,6 +21,7 @@
 - Board
     - printBoard()
     - hasFinished()
+    - addPiece()
 
 - Player
     - getName()
